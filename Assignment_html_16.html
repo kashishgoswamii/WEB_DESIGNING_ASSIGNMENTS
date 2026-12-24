@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Select and Textarea</title>
+</head>
+
+<body>
+
+    <h1>HTML Form Controls</h1>
+
+    <form>
+
+        <label for="course">Select Your Course:</label>
+
+        <select id="course" name="course">
+
+            <option value="">Choose Course</option>
+            <option value="html">HTML</option>
+            <option value="css">CSS</option>
+            <option value="javascript">JavaScript</option>
+            <option value="python">Python</option>
+
+        </select>
+
+        <br><br>
+
+        <label for="message">Enter Your Message:</label>
+
+        <br>
+
+        <textarea
+            id="message"
+            name="message"
+            rows="5"
+            cols="40"
+            placeholder="Write your message here">
+        </textarea>
+
+        <br><br>
+
+        <button type="submit">Submit</button>
+
+        <button type="reset">Reset</button>
+
+        <button type="button" onclick="alert('Hello Student!')">
+            Click Me
+        </button>
+
+    </form>
+
+</body>
+</html>

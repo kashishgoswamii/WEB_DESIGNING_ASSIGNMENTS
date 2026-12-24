@@ -1,0 +1,90 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nested and Responsive Tables</title>
+
+    <style>
+        body {
+            font-family: Arial;
+        }
+
+        .table-container {
+            overflow-x: auto;
+        }
+
+        table {
+            border-collapse: collapse;
+            width: 100%;
+        }
+
+        th, td {
+            border: 1px solid black;
+            padding: 10px;
+            text-align: center;
+        }
+
+        th {
+            background-color: lightblue;
+        }
+
+        table table {
+            background-color: #f2f2f2;
+        }
+    </style>
+
+</head>
+
+<body>
+
+    <h1>Nested and Responsive Tables</h1>
+
+    <div class="table-container">
+
+        <table>
+
+            <tr>
+                <th>Department</th>
+                <th>Teacher</th>
+                <th>Courses</th>
+            </tr>
+
+            <tr>
+                <td>Computer Science</td>
+                <td>Mr. Sharma</td>
+
+                <td>
+                    <table>
+                        <tr>
+                            <th>Course</th>
+                            <th>Duration</th>
+                        </tr>
+
+                        <tr>
+                            <td>HTML</td>
+                            <td>2 Weeks</td>
+                        </tr>
+
+                        <tr>
+                            <td>CSS</td>
+                            <td>3 Weeks</td>
+                        </tr>
+                    </table>
+                </td>
+            </tr>
+
+            <tr>
+                <td>Commerce</td>
+                <td>Ms. Priya</td>
+                <td>Accounting</td>
+            </tr>
+
+        </table>
+
+    </div>
+
+</body>
+</html>
